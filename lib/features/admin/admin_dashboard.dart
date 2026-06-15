@@ -33,7 +33,7 @@ class _AdminDashboardState extends State<AdminDashboard> {
   Widget build(BuildContext context) {
     return Scaffold(
       appBar: AppBar(
-        title: const Text('Admin Panel'),
+        title: const Text('Kelola Wisma'),
         actions: [
           IconButton(
             icon: const Icon(Icons.logout),

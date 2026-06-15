@@ -18,9 +18,6 @@ class PdfInvoiceService {
   }) async {
     final pdf = pw.Document();
 
-    // =========================================================================
-    // 1. LOGIKA UTAMA: AGGREGATION & GROUPING DATA PER ORANG / KAMAR
-    // =========================================================================
     Map<String, Map<String, dynamic>> dataPerOrang = {};
 
     for (var rental in rentals) {
